@@ -90,3 +90,9 @@ variable "contact_emails" {
     error_message = "Podaj co najmniej jeden poprawny adres e-mail, np. imie.nazwisko@student.pk.edu.pl."
   }
 }
+
+variable "gallery_reader_ids" {
+  description = "Object ID"
+  type = set(string)
+  default = []
+}
